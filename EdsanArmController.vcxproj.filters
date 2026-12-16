@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\EdsanArmController_v2_2\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\EdsanArmController_v2_2\src\ui\ArmViewerWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\EdsanArmController_v2_2\src\ui\MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\EdsanArmController_v2_2\build\CMakeFiles\c8970df895f64b7b9c779d3fe9805a1a\timestamp_(CONFIG).rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\EdsanArmController_v2_2\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\timestamp_Debug" />
+    <None Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\timestamp_Release" />
+    <None Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\timestamp_MinSizeRel" />
+    <None Include="C:\EdsanArmController_v2_2\build\EdsanArmController_autogen\timestamp_RelWithDebInfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7534170B-FEA2-3D03-9F2B-42A034BFE590}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9E15454B-A2F8-39AE-A54B-54F956B6D2B1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
